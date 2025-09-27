@@ -1,0 +1,11 @@
+This is a naive approach to mimic the behavior of
+the Unix command `cat`.
+
+It reads the contents of a collection of files, concatenates them,
+and outputs the result to the standard output (console).
+
+It also supports reading from standard input if no files are provided.
+This is useful for piping data into the program.
+
+Note: This implementation does not handle all edge cases
+and is intended for educational purposes only.
